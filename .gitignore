@@ -1,0 +1,34 @@
+# Python кэш
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Большие файлы карт
+*.mbtiles
+*.sqlite
+data/regions/
+data/maps/
+*.png
+*.jpg
+
+# Офлайн-карты и инструменты
+*.pmtiles
+data/regions/
+tools/pmtiles
